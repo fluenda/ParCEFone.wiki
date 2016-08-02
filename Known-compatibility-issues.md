@@ -6,3 +6,4 @@ Here's a list of known compatibility issues:
 
 > "The time at which the event related to the activity was received. The format is MMM dd yyyy HH:mm:ss or milliseconds since epoch (Jan 1st 1970)." 
 
+We are currently waiting for HPE to provide clarification around this and will adjust code accordingly.
